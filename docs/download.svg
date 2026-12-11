@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="306" height="56" viewBox="0 0 306 56" role="img" aria-labelledby="label">
+  <title id="label">원클릭 설치기 받기 · EXE</title>
+  <defs>
+    <linearGradient id="brass" x2="0" y2="1">
+      <stop stop-color="#f7dea7"/>
+      <stop offset="1" stop-color="#dfb76f"/>
+    </linearGradient>
+  </defs>
+  <path d="M9 1H305V46L296 55H1V9Z" fill="url(#brass)" stroke="#b28a47" stroke-width="1.5"/>
+  <g fill="none" stroke="#1a2029" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M31 16v16m-7-7 7 7 7-7M20 33v6h22v-6"/>
+  </g>
+  <path d="M59 13v30" stroke="#91723f"/>
+  <text x="148" y="34" fill="#141c25" text-anchor="middle" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="17" font-weight="700">원클릭 설치기 받기</text>
+  <rect x="236" y="15" width="51" height="26" rx="4" fill="#18212b"/>
+  <text x="262" y="33" text-anchor="middle" fill="#f8dda4" font-family="Arial,sans-serif" font-weight="700" font-size="13" letter-spacing="1">EXE</text>
+</svg>
