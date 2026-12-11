@@ -7,14 +7,14 @@
 특성·축복 설명부터 고행, 칭호, 대사까지 어색한 표현과 오역을 다듬었습니다.  
 Windows에서 Steam과 Xbox PC를 지원합니다.
 
-[![원클릭 설치기 받기 · MB_Korean_Enhanced.exe](docs/download.svg)](https://github.com/thdxogus00-afk/MB-Korean-Enhanced/releases/download/installer-v1.0.1/MB_Korean_Enhanced.exe)
+[![원클릭 설치기 받기 · MB_Korean_Enhanced.exe](docs/download.svg)](https://github.com/thdxogus00-afk/MB-Korean-Enhanced/releases/download/ko-r4/MB_Korean_Enhanced.exe)
 
-[설치기 1.0.1 배포 페이지](https://github.com/thdxogus00-afk/MB-Korean-Enhanced/releases/tag/installer-v1.0.1) &nbsp; · &nbsp; [번역 데이터 1.0.2 변경 내역](https://github.com/thdxogus00-afk/MB-Korean-Enhanced/releases/tag/ko-r3)
+[원클릭 설치기 1.0.1 · 번역 1.0.3 배포 및 변경 내역](https://github.com/thdxogus00-afk/MB-Korean-Enhanced/releases/tag/ko-r4)
 
 </div>
 
 > [!TIP]
-> 처음 설치할 때는 위 버튼에서 **MB_Korean_Enhanced.exe** 하나만 받으세요. GitHub의 **Latest**는 설치기가 확인하는 번역 데이터입니다. `translation.json`과 `translation.zip`은 따로 받지 않아도 됩니다.
+> 처음 설치할 때는 위 버튼에서 **MB_Korean_Enhanced.exe** 하나만 받으세요. 설치기에 번역 1.0.3이 포함되어 있습니다. `translation.json`과 `translation.zip`은 따로 받지 않아도 됩니다.
 
 ## 처음 설치할 때
 
@@ -38,13 +38,14 @@ R19 매니저가 현지화를 관리하는 경우 원클릭 설치기를 따로 
 
 **번역**은 설치기를 열면 자동으로 확인합니다. 창이 이미 열려 있다면 **번역 업데이트 확인**을 누르세요. 새 번역이 있을 때 **업데이트 적용**을 누르면 서명과 파일을 검증한 뒤 반영합니다.
 
-**설치기**는 새 EXE를 받아 교체합니다. 기존 설치기 1.0에서도 번역 1.0.2를 받을 수 있습니다. DMF 백업과 재설치 기능은 설치기 1.0.1부터 지원합니다.
+**설치기**는 새 EXE를 받아 교체합니다. 기존 설치기 1.0과 1.0.1 모두 **번역 업데이트 확인 → 업데이트 적용**으로 번역 1.0.3을 받을 수 있습니다. DMF 백업과 재설치 기능은 설치기 1.0.1부터 지원합니다.
 
 ## 문제가 생겼을 때
 
 | 상황 | 조치 |
 | --- | --- |
 | 게임 패치나 무결성 검사 후 현지화가 풀렸습니다. | 게임을 종료하고 설치기를 다시 열어 **다시 적용**을 누르세요. **게임 실행**이 보이면 적용된 상태입니다. |
+| 무기 특전과 축복 설명에 강조 색상이 보이지 않습니다. | 번역 1.0.3을 적용한 뒤 모드 옵션에서 **색상 프리셋**을 **기본**으로 선택하고 장비 화면을 다시 여세요. |
 | DMF가 최신인데 버전이 다르다고 나옵니다. | 설치기 1.0.1을 실행하세요. 호환되는 DMF 26.10.22와 26.08.19는 그대로 사용합니다. **DMF 백업 후 재설치**가 뜨면 확인창에서 같은 버튼을 다시 누르세요. |
 | 다른 모드와 충돌합니다. | **상세 안내**에서 해당 파일을 확인하세요. Vortex가 관리하는 파일이라면 안내에 따라 다시 배포한 뒤 **상태 다시 확인**을 누르세요. |
 | 설치 도중 PC가 꺼졌습니다. | 설치기를 다시 열고 **복구 후 다시 적용**을 누르세요. |
